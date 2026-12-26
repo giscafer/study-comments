@@ -1,0 +1,11 @@
+{
+  "origins": [
+    "https://study.giscafer.com"
+  ],
+  "originsRegex": [
+    "http://localhost:[0-9]+",
+    "http://127\\.0\\.0\\.1:[0-9]+",
+    "https://.*\\.vercel\\.app"
+  ],
+  "defaultCommentOrder": "oldest"
+}
