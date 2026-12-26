@@ -1,6 +1,6 @@
 # study-comments
 
-见微学堂（https://study.giscafer.com）的评论与留言板数据仓库。内容以 GitHub Discussions 的形式保存，不存放站点源码。
+见微学堂 https://study.giscafer.com 的评论与留言板数据仓库。内容以 GitHub Discussions 的形式保存，不存放站点源码。
 
 - 文章评论：分类 `Announcements`，giscus 以文章路径（pathname）关联 Discussion。
 - 留言板：分类 `General`，giscus 以固定 term `guestbook` 关联 Discussion。
